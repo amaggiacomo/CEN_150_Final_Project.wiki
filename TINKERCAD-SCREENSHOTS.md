@@ -4,5 +4,10 @@ LED: https://drive.google.com/open?id=1IxpNGFj3-Ql19Bg29dyuzAp3ZxG0FjPY
 ***
 
 PIEZO BUZZER: https://drive.google.com/open?id=1AFv53LOJEkxlbTbjCqvnOhW0wo8v1DFX
+***
+
 DESIGN DRAWING FOR HOOKING UP THREE BUTTONS: https://drive.google.com/open?id=1ADDI3T9tGAHV7TUeuz6tXFBybfqqHxbr
+***
+
 THREE BUTTONS: https://drive.google.com/open?id=16_JmGcuBEvCDrDL6A67req4EGGZUSGZU
+***
