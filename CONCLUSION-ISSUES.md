@@ -1,0 +1,1 @@
+Overall, the project was not overly complicated. This is made especially apparent when it is broken down into even smaller steps in the beginning in order to practice hooking up LEDs and such.
