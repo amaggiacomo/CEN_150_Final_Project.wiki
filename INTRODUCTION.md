@@ -1,1 +1,1 @@
-fd
+This project involved utilizing a wide variety of different resources for completion. It began with simply sketching on paper, then evolved to using TinkerCad, the incorporated using Fritzing, and now finally, GitHub.
